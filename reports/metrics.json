@@ -1,0 +1,139 @@
+{
+  "dataset": {
+    "rows": 10000,
+    "features": 12,
+    "churn_rate": 0.2037,
+    "test_size": 2000
+  },
+  "models": {
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "accuracy": 0.809,
+      "precision": 0.5984,
+      "recall": 0.1867,
+      "f1": 0.2846,
+      "roc_auc": 0.7743,
+      "confusion_matrix": [
+        [
+          1542,
+          51
+        ],
+        [
+          331,
+          76
+        ]
+      ],
+      "cv_roc_auc_mean": 0.7626,
+      "cv_roc_auc_std": 0.0207
+    },
+    "random_forest": {
+      "model": "random_forest",
+      "accuracy": 0.858,
+      "precision": 0.7595,
+      "recall": 0.4423,
+      "f1": 0.559,
+      "roc_auc": 0.8525,
+      "confusion_matrix": [
+        [
+          1536,
+          57
+        ],
+        [
+          227,
+          180
+        ]
+      ],
+      "cv_roc_auc_mean": 0.8506,
+      "cv_roc_auc_std": 0.0119
+    },
+    "hist_gradient_boosting": {
+      "model": "hist_gradient_boosting",
+      "accuracy": 0.858,
+      "precision": 0.7375,
+      "recall": 0.4693,
+      "f1": 0.5736,
+      "roc_auc": 0.8586,
+      "confusion_matrix": [
+        [
+          1525,
+          68
+        ],
+        [
+          216,
+          191
+        ]
+      ],
+      "cv_roc_auc_mean": 0.8571,
+      "cv_roc_auc_std": 0.0129
+    },
+    "xgboost": {
+      "model": "xgboost",
+      "accuracy": 0.871,
+      "precision": 0.7945,
+      "recall": 0.4939,
+      "f1": 0.6091,
+      "roc_auc": 0.8649,
+      "confusion_matrix": [
+        [
+          1541,
+          52
+        ],
+        [
+          206,
+          201
+        ]
+      ],
+      "cv_roc_auc_mean": 0.8641,
+      "cv_roc_auc_std": 0.0108
+    }
+  },
+  "best_model": "xgboost",
+  "threshold_analysis": [
+    {
+      "threshold": 0.2,
+      "contacted": 640,
+      "true_positives": 311,
+      "net_benefit_usd": 123500
+    },
+    {
+      "threshold": 0.3,
+      "contacted": 441,
+      "true_positives": 264,
+      "net_benefit_usd": 109950
+    },
+    {
+      "threshold": 0.4,
+      "contacted": 335,
+      "true_positives": 231,
+      "net_benefit_usd": 98750
+    },
+    {
+      "threshold": 0.5,
+      "contacted": 253,
+      "true_positives": 201,
+      "net_benefit_usd": 87850
+    },
+    {
+      "threshold": 0.6,
+      "contacted": 190,
+      "true_positives": 162,
+      "net_benefit_usd": 71500
+    },
+    {
+      "threshold": 0.7,
+      "contacted": 151,
+      "true_positives": 137,
+      "net_benefit_usd": 60950
+    }
+  ],
+  "best_threshold_by_net_benefit": {
+    "threshold": 0.2,
+    "contacted": 640,
+    "true_positives": 311,
+    "net_benefit_usd": 123500
+  },
+  "top_100_at_risk": {
+    "mean_churn_probability": 0.9258,
+    "actually_churned": 94
+  }
+}
